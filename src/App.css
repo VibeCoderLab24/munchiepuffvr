@@ -151,4 +151,15 @@ button:hover {
   .nav a {
     margin: 8px;
   }
+}.navLinks {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.navLinks a {
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 8px 4px;
 }

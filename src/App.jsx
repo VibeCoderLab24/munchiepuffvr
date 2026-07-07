@@ -1,17 +1,10 @@
 import './App.css'
-
+import Navbar from './components/Navbar'
 function App() {
   return (
     <main className="page">
-      <nav className="nav">
-        <h2>Munchie<span>Puff</span>VR</h2>
-        <div>
-          <a>Home</a>
-          <a>Videos</a>
-          <a>Schedule</a>
-          <a>About</a>
-        </div>
-      </nav>
+      <Navbar />
+      
 
       <section className="hero">
         <div className="heroText">
