@@ -162,4 +162,31 @@ button:hover {
   font-weight: bold;
   cursor: pointer;
   padding: 8px 4px;
+}.heroEpic::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(255,106,0,.15), transparent 30%),
+    radial-gradient(circle at 20% 90%, rgba(255,106,0,.25), transparent 25%);
+  pointer-events: none;
+}
+
+.heroEpic {
+  position: relative;
+  overflow: hidden;
+}
+
+.heroEpic > * {
+  position: relative;
+  z-index: 1;
+}
+
+.heroText h1 {
+  font-style: italic;
+  letter-spacing: -2px;
+}
+
+button {
+  box-shadow: 0 0 18px rgba(255, 106, 0, 0.25);
 }

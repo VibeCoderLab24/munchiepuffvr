@@ -1,29 +1,34 @@
 import './App.css'
 import Navbar from './components/Navbar'
+
 function App() {
   return (
     <main className="page">
       <Navbar />
-      
 
-      <section className="hero">
+      <section className="hero heroEpic">
         <div className="heroText">
-          <h1>Munchie<span>Puff</span>VR</h1>
-          <h3>VR Gaming. Epic Moments. Real Community.</h3>
-          <p>
-            Gorilla Tag, funny moments, challenges, and scheduled game nights
-            where fans can pick the game and play with me.
-          </p>
+          <p className="eyebrow">Gorilla Tag and More!</p>
+
+          <h1>
+            Welcome to the <span>Puff Squad!</span>
+          </h1>
+
+          <h3>
+            Epic Gorilla Tag Adventures, VR Games, and Community Game Nights!
+          </h3>
 
           <div className="buttons">
-            <button>Watch Videos</button>
-            <button className="outline">Join the Puff Squad</button>
+            <button>▶ Watch Latest Video</button>
+            <button className="outline">Join the Community</button>
           </div>
         </div>
 
-        <div className="heroCard">
-          <h2>Gorilla Tag</h2>
-          <p>Funny VR moments, epic chases, and community game nights.</p>
+        <div className="heroCard heroPoster">
+          <div className="heroOverlay">
+            <h2>🦍 MunchiePuffVR</h2>
+            <p>Funny moments, crazy chases, and good vibes only.</p>
+          </div>
         </div>
       </section>
 
